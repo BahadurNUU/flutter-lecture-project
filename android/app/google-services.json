@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1063720411052",
+    "project_id": "flutter-lecture-project",
+    "storage_bucket": "flutter-lecture-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1063720411052:android:82d1898709ae3b7fa5a409",
+        "android_client_info": {
+          "package_name": "com.example.flutter_lecture"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfSflkEBz7QjQ8asFqUi2MV9lAyGqyxM4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
